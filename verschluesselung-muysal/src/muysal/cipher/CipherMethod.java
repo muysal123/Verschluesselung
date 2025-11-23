@@ -1,2 +1,5 @@
-public class CipherMethod {
+public enum CipherMethod {
+    NONE,
+    SUBSTITUTION,
+    SHIFT,
 }
