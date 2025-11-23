@@ -1,5 +1,4 @@
 public class MonoAlphabeticCipher {
-    public class MonoAlphabeticCipher {
         protected final String ALPHABET = "abcdefghijklmnopqrstuvwxyzäöüß";
         private String secretAlphabet;
 
@@ -38,6 +37,4 @@ public class MonoAlphabeticCipher {
         }
         return decryptedStr;
     }
-
-
 }
