@@ -15,5 +15,29 @@ public class MonoAlphabeticCipher {
             this.secretAlphabet = alphabet;
         }
     }
+    public String encrypt(String text) {
+        if (text == null) throw new IllegalArgumentException("Text cannot be null");
+        String encryptedStr = "";
+        String formattedText = text.toLowerCase();
+        for (int i = 0; i < formattedText.length(); ++i) {
+            char c = formattedText.charAt(i);
+            int index = ALPHABET.indexOf(c);
+            encryptedStr += (index != -1) ? secretAlphabet.charAt(index) : c;
+        }
+        return encryptedStr;
+    }
+
+    public String decrypt(String text) {
+        if (text == null) throw new IllegalArgumentException("Text cannot be null");
+        String decryptedStr = "";
+        String formattedText = text.toLowerCase();
+        for (int i = 0; i < formattedText.length(); ++i) {
+            char c = formattedText.charAt(i);
+            int index = secretAlphabet.indexOf(c);
+            decryptedStr += (index != -1) ? ALPHABET.charAt(index) : c;
+        }
+        return decryptedStr;
+    }
+
 
 }
